@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Plugins**
+
 Plugins in EventGhost serve mostly two functionalities:
 
 * They can extend the list of actions EventGhost can handle.
