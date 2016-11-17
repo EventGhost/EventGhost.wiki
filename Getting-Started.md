@@ -1,5 +1,6 @@
 > [Wiki](Home) ▸ [Tutorials](Tutorials) ▸ **Getting Started**
 
+## ToC
 * [Main Window](#Main_Window)
   * [Logger Pane](#Logger_Pane)
   * [Configuration Pane](#Configuration_Pane)
