@@ -76,7 +76,7 @@ Adding new Plugins to your configuration is very simple:
 
 The Plugin you selected will be added to the Autostart container and a dialog may appear to configure additional settings if needed.
 
-See the Plugin List for more details on the available Plugins.
+See the [Plugin List](Plugins) for more details on the available Plugins.
 
 <a name="Assigning_Events_to_Macros"></a>
 ## Assigning Events to Macros
