@@ -9,17 +9,11 @@ with the right plugin, the right macro, and a little ingenuity, the sky's the li
 * [Plugins](Plugins)
 * [Documentation](Documentation)
 * [Tutorials](Tutorials)
+* [Downloads](Downloads)
 
 ## Support
 
 * [Forum](http://www.eventghost.net/forum)
-
-## Download
-
-EventGhost runs on Microsoft Windows 2000/XP/Vista/7/8/10. 
-
-* [Download](/EventGhost/EventGhost/releases)
-* [Release Notes](/EventGhost/EventGhost/blob/master/CHANGELOG.md)
 
 ## License
 
