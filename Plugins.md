@@ -237,17 +237,22 @@ Please feel free to add links to your work!
 
 ### General Plugins
 
+* [**AudioEndpoint**](http://www.eventghost.net/forum/viewtopic.php?f=9&t=6213) - [(Forum)](http://www.eventghost.net/forum/viewtopic.php?f=9&t=6213)
 * [**IntelliSpeech**](http://www.eventghost.net/forum/viewtopic.php?f=9&t=6315) -
 [(Forum)](http://www.eventghost.net/forum/viewtopic.php?f=9&t=6315)
 * [**SMTPd**](https://github.com/techoguy/EG-SMTPd-Plugin) - an EG mail server to create events from alert emails
 [(Forum)](http://www.eventghost.net/forum/viewtopic.php?f=9&t=7833)
+* [**SSH**](http://www.eventghost.net/forum/viewtopic.php?f=9&t=6021) - [(Forum)](http://www.eventghost.net/forum/viewtopic.php?f=9&t=6021)
 
 ### Input Devices
 
 ### Software Control
 
+* [**AIMP_2**](http://www.eventghost.net/forum/viewtopic.php?f=9&t=5962) - Control your AIMP media player
+[(Forum)](http://www.eventghost.net/forum/viewtopic.php?f=9&t=5962)
 * [**Sonos**](https://github.com/techoguy/Full-SONOS-Control-For-EventGhost) - Control your SONOS players
 [(Forum)](http://www.eventghost.net/forum/viewtopic.php?f=9&t=6078)
+
 
 ### Hardware Control
 
@@ -255,3 +260,5 @@ Please feel free to add links to your work!
 [(Forum)](http://www.eventghost.net/forum/viewtopic.php?f=9&t=8090)
 * [**Philips Hue**](http://www.eventghost.net/forum/viewtopic.php?f=9&t=6770) - Control Philips Hue via the Hue Bridge - 
 [(Forum)](http://www.eventghost.net/forum/viewtopic.php?f=9&t=6770)
+* [**Pioneer_AV_NET**](http://www.eventghost.net/forum/viewtopic.php?f=10&t=3836) - [(Forum)](http://www.eventghost.net/forum/viewtopic.php?f=10&t=3836)
+* [**Webserver - Z-Way**](http://www.eventghost.net/forum/viewtopic.php?f=9&t=6867) - [(Forum)](http://www.eventghost.net/forum/viewtopic.php?f=9&t=6867)
